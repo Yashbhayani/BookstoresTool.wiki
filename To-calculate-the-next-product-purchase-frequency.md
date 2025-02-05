@@ -61,6 +61,31 @@ FROM (
 GROUP BY next_product.productname;
 ```
 
+```
+SELECT 
+    YEAR(p1.purchase_date) AS year, 
+    MONTH(p1.purchase_date) AS month, 
+    next_product.productname, 
+    COUNT(*) AS frequency,
+    ROUND((COUNT(*) / total_mobile_buyers.total_buyers) * 100, 2) AS percentage
+FROM (
+    SELECT p1.userid, p1.productname AS current_product, p2.productname AS next_product, p1.purchase_date
+    FROM products p1
+    JOIN products p2 
+        ON p1.userid = p2.userid 
+        AND p2.id = p1.id + 1
+    WHERE p1.productname = 'Mobile'
+) AS next_product
+JOIN (
+    SELECT COUNT(DISTINCT userid) AS total_buyers
+    FROM products
+    WHERE productname = 'Mobile'
+) AS total_mobile_buyers
+JOIN products p1 ON p1.userid = next_product.userid
+GROUP BY year, month, next_product.productname
+ORDER BY year, month, frequency DESC;
+```
+
 ### Explanation of the SQL:
 
 - **Join Condition (`JOIN products p2 ON p1.userid = p2.userid AND p2.id = p1.id + 1`)**:

@@ -61,7 +61,7 @@ FROM (
 GROUP BY next_product.productname;
 ```
 
-```
+```sql
 SELECT 
     YEAR(p1.purchase_date) AS year, 
     MONTH(p1.purchase_date) AS month, 

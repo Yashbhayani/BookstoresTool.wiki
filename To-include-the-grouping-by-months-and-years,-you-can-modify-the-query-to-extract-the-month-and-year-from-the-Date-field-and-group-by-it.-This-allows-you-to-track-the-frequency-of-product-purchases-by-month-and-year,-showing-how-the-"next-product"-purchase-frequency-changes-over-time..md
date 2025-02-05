@@ -2,6 +2,27 @@ To include the grouping by months and years, you can modify the query to extract
 
 Here’s an updated SQL query with grouping by year and month:
 
+| id  | userid | productname    | Date                |
+|-----|--------|----------------|---------------------|
+| 1   | 1      | Mobile         | 2024-02-04 23:02:51 |
+| 2   | 1      | Mobile Case    | 2024-02-05 23:02:51 |
+| 3   | 2      | Laptop         | 2024-03-04 23:02:51 |
+| 4   | 2      | Laptop Bag     | 2024-03-06 23:02:51 |
+| 5   | 3      | Mobile         | 2024-02-05 23:02:51 |
+| 6   | 3      | Earbuds        | 2024-02-07 23:02:51 |
+| 7   | 4      | T.V            | 2024-02-08 23:02:51 |
+| 8   | 4      | Remote         | 2024-02-10 23:02:51 |
+| 9   | 5      | Mobile         | 2024-03-14 23:02:51 |
+| 10  | 5      | Mobile Case    | 2024-03-13 23:02:51 |
+| 11  | 5      | Earbuds        | 2024-03-21 23:02:51 |
+| 12  | 6      | Laptop         | 2024-06-15 23:02:51 |
+| 13  | 6      | Laptop Charging| 2024-06-19 23:02:51 |
+| 14  | 1      | Earbuds        | 2024-02-20 23:02:51 |
+| 15  | 7      | Mobile         | 2024-02-20 23:02:51 |
+| 16  | 7      | Mobile Case    | 2024-02-20 23:02:51 |
+| 17  | 7      | Earbuds        | 2024-02-20 23:02:51 |
+
+
 ### SQL Query with Grouping by Month and Year:
 
 ```sql

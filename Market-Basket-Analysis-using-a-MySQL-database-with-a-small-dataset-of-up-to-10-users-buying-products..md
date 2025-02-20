@@ -39,6 +39,32 @@ INSERT INTO transactions (TransactionID, Item) VALUES
 (10, 'Bread');
 ```
 
+
+
+| TransactionID | Item   |
+|---------------|--------|
+| 1             | Milk   |
+| 1             | Bread  |
+| 2             | Milk   |
+| 2             | Butter |
+| 3             | Bread  |
+| 3             | Butter |
+| 4             | Milk   |
+| 4             | Cheese |
+| 5             | Cheese |
+| 5             | Bread  |
+| 6             | Bread  |
+| 6             | Butter |
+| 7             | Butter |
+| 7             | Cheese |
+| 8             | Cheese |
+| 8             | Milk   |
+| 9             | Bread  |
+| 9             | Butter |
+| 10            | Milk   |
+| 10            | Bread  |
+
+
 ### Step 2: Generate Item Pairs and Calculate Support
 
 Now we will write a query to generate item pairs that appear together in the transactions, and calculate their **support**. The support is the fraction of transactions that contain both items in the pair.
